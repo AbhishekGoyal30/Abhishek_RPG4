@@ -1,0 +1,12 @@
+       01  EMAIL-REQUEST.
+           05  EMAIL-TO            PIC X(50).
+           05  EMAIL-SUBJECT       PIC X(100).
+           05  EMAIL-BODY          PIC X(500).
+           05  EMAIL-STATUS        PIC X(20).
+       
+       01  CARRIER-EMAIL-TABLE.
+           05  CARRIER-EMAIL OCCURS 3 TIMES.
+               10  CARRIER-ORG-NAME    PIC X(30).
+               10  CARRIER-ORG-TYPE    PIC X(20).
+               10  CARRIER-EMAIL-ADDR  PIC X(50).
+               10  CARRIER-SELECTED    PIC X(1).

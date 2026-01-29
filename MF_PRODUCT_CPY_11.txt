@@ -1,0 +1,10 @@
+
+       01  PRODUCT-RECORD.
+           05  PRODUCT-ID          PIC X(10).
+           05  PLACEMENT-ID        PIC X(10).
+           05  PRODUCT-NAME        PIC X(30).
+           05  PRODUCT-TYPE        PIC X(20).
+           05  COVERAGE-LIMIT      PIC 9(12)V99.
+           05  DEDUCTIBLE          PIC 9(10)V99.
+           05  PREMIUM             PIC 9(10)V99.
+           05  PRODUCT-STATUS      PIC X(10).

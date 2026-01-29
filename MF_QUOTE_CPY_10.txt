@@ -1,0 +1,31 @@
+       01  QUOTE-RECORD.
+           05  QUOTE-ID            PIC X(10).
+           05  RFQ-ID              PIC X(10).
+           05  SUBMISSION-ID       PIC X(10).
+           05  CARRIER-NAME        PIC X(30).
+           05  RESPONSE-STATUS     PIC X(20).
+           05  ACTION              PIC X(20).
+           05  QUOTE-DATE          PIC X(10).
+           05  QUOTE-AMOUNT        PIC 9(12)V99.
+           05  QUOTE-STATUS        PIC X(15).
+           05  DESCRIPTION         PIC X(50).
+           05  ATTACH-POINT        PIC 9(12)V99.
+           05  LIMIT               PIC 9(15)V99.
+           05  TOTAL-PREMIUM       PIC 9(12)V99.
+           05  QUOTED-CAPACITY     PIC 9(3)V99.
+           05  PREMIUM             PIC 9(12)V99.
+           05  QUOTE-EXPIRY-DATE   PIC X(10).
+           05  UW-SUBMISSION-NUM   PIC X(15).
+           05  DISTRIBUTION-TYPE   PIC X(15).
+           05  COMPARE-FLAG        PIC X(1).
+      * ENHANCED FIELDS
+           05  BASE-PREMIUM        PIC 9(12)V99.
+           05  RISK-PREMIUM        PIC 9(10)V99.
+           05  COMMISSION-RATE     PIC 9(2)V99.
+           05  COMMISSION-AMOUNT   PIC 9(10)V99.
+           05  COMPETITIVENESS     PIC X(10).
+           05  QUOTE-SCORE         PIC 9(3).
+           05  VALIDATION-STATUS   PIC X(15).
+           05  PRICING-METHOD      PIC X(15).
+           05  LAST-MODIFIED       PIC X(26).
+           05  CREATED-BY          PIC X(30).

@@ -1,0 +1,17 @@
+       01  SUBMISSION-RECORD.
+           05  SUBMISSION-ID       PIC X(10).
+           05  PRODUCT-ID          PIC X(10).
+           05  SUBMISSION-DATE     PIC X(10).
+           05  VALID-UNTIL-DATE    PIC X(10).
+           05  BROKER-REF          PIC X(20).
+           05  SUBMISSION-STATUS   PIC X(10).
+      * ENHANCED FIELDS
+           05  WORKFLOW-STATE      PIC X(20).
+           05  ASSIGNED-USER       PIC X(30).
+           05  PRIORITY-LEVEL      PIC X(10).
+           05  VALIDATION-SCORE    PIC 9(3).
+           05  BUSINESS-RULE-STATUS PIC X(15).
+           05  SLA-DUE-DATE        PIC X(10).
+           05  ESCALATION-FLAG     PIC X(1).
+           05  LAST-MODIFIED       PIC X(26).
+           05  CREATED-BY          PIC X(30).

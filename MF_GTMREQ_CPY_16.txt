@@ -1,0 +1,8 @@
+       01  GTM-REQUEST-RECORD.
+           05  GTM-RFQ-ID          PIC X(10).
+           05  GTM-SUBMISSION-ID   PIC X(10).
+           05  GTM-DISTRIBUTION    PIC X(15).
+           05  GTM-CARRIER-NAME    PIC X(30).
+           05  GTM-CARRIER-TYPE    PIC X(20).
+           05  GTM-STATUS          PIC X(20).
+           05  GTM-CREATED-DATE    PIC X(10).

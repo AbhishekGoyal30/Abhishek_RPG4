@@ -1,0 +1,20 @@
+       01  RFQ-API-REQUEST.
+           05  RFQ-ID              PIC X(10).
+           05  SUBMISSION-ID       PIC X(10).
+           05  PLACEMENT-ID        PIC X(10).
+           05  PRODUCT-ID          PIC X(10).
+           05  CLIENT-NAME         PIC X(30).
+           05  BROKER-NAME         PIC X(30).
+           05  CARRIER-NAME        PIC X(30).
+           05  BUSINESS-TYPE       PIC X(15).
+           05  INCEPTION-DATE      PIC X(10).
+           05  EXPIRY-DATE         PIC X(10).
+           05  CURRENCY-CODE       PIC X(3).
+           05  LIMIT-AMOUNT        PIC 9(15)V99.
+           05  DEDUCTIBLE-AMOUNT   PIC 9(12)V99.
+           05  PREMIUM-ESTIMATE    PIC 9(12)V99.
+           05  COMMISSION-RATE     PIC 9(3)V99.
+           05  RFQ-STATUS          PIC X(20).
+           05  PRIORITY-LEVEL      PIC X(10).
+           05  SUBMISSION-DATE     PIC X(10).
+           05  RESPONSE-DUE-DATE   PIC X(10).

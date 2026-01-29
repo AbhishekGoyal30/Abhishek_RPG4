@@ -1,0 +1,21 @@
+       01  PRICING-RECORD.
+           05  PRICING-ID          PIC X(10).
+           05  PRODUCT-TYPE        PIC X(20).
+           05  RISK-CATEGORY       PIC X(15).
+           05  BASE-RATE           PIC 9(3)V99.
+           05  RISK-MULTIPLIER     PIC 9(1)V99.
+           05  COMMISSION-RATE     PIC 9(2)V99.
+           05  MIN-PREMIUM         PIC 9(10)V99.
+           05  MAX-PREMIUM         PIC 9(12)V99.
+           05  EFFECTIVE-DATE      PIC X(10).
+           05  EXPIRY-DATE         PIC X(10).
+           05  PRICING-STATUS      PIC X(10).
+           
+       01  PRICING-CALCULATION.
+           05  CALC-BASE-PREMIUM   PIC 9(12)V99.
+           05  CALC-RISK-PREMIUM   PIC 9(12)V99.
+           05  CALC-TOTAL-PREMIUM  PIC 9(12)V99.
+           05  CALC-COMMISSION     PIC 9(10)V99.
+           05  CALC-NET-PREMIUM    PIC 9(12)V99.
+           05  CALC-DEVIATION-PCT  PIC S9(3)V99.
+           05  CALC-COMPETITIVENESS PIC X(10).

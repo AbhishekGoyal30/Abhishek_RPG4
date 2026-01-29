@@ -1,0 +1,17 @@
+       01  VALIDATION-RECORD.
+           05  VALIDATION-ID       PIC X(10).
+           05  FIELD-NAME          PIC X(30).
+           05  VALIDATION-TYPE     PIC X(15).
+           05  MIN-VALUE           PIC X(20).
+           05  MAX-VALUE           PIC X(20).
+           05  REQUIRED-FLAG       PIC X(1).
+           05  FORMAT-MASK         PIC X(30).
+           05  ERROR-MESSAGE       PIC X(100).
+           05  VALIDATION-STATUS   PIC X(10).
+           
+       01  VALIDATION-RESULT.
+           05  FIELD-VALID-FLAG    PIC X(1).
+           05  ERROR-COUNT         PIC 9(3).
+           05  WARNING-COUNT       PIC 9(3).
+           05  VALIDATION-MESSAGE  PIC X(200).
+           05  SEVERITY-LEVEL      PIC X(10).

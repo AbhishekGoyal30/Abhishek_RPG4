@@ -1,0 +1,17 @@
+       01  DOCUMENT-RECORD.
+           05  DOCUMENT-ID         PIC X(10).
+           05  CLIENT-ID           PIC X(8).
+           05  SUBMISSION-ID       PIC X(10).
+           05  DOCUMENT-TYPE       PIC X(20).
+           05  DOCUMENT-NAME       PIC X(50).
+           05  FILE-PATH           PIC X(100).
+           05  FILE-SIZE           PIC 9(10).
+           05  UPLOAD-DATE         PIC X(10).
+           05  UPLOADED-BY         PIC X(30).
+           05  DOCUMENT-STATUS     PIC X(15).
+           05  MIME-TYPE           PIC X(30).
+           05  CLIENT-NAME         PIC X(30).
+           05  POLICY-YEAR         PIC X(15).
+           05  CARRIER-NAME        PIC X(30).
+           05  DATE-RECEIVED       PIC X(10).
+           05  METADATA-TAGS       PIC X(100).

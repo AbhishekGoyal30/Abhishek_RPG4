@@ -1,0 +1,19 @@
+      * BUSINESS RULES COPYBOOK
+       01  BUSINESS-RULE-RECORD.
+           05  RULE-ID             PIC X(10).
+           05  RULE-NAME           PIC X(50).
+           05  RULE-TYPE           PIC X(20).
+           05  RULE-CATEGORY       PIC X(15).
+           05  RULE-CONDITION      PIC X(200).
+           05  RULE-ACTION         PIC X(200).
+           05  RULE-PRIORITY       PIC 9(2).
+           05  RULE-STATUS         PIC X(10).
+           05  EFFECTIVE-DATE      PIC X(10).
+           05  EXPIRY-DATE         PIC X(10).
+           
+       01  RULE-EXECUTION-RESULT.
+           05  RULE-FIRED-FLAG     PIC X(1).
+           05  RULE-RESULT         PIC X(20).
+           05  RULE-MESSAGE        PIC X(100).
+           05  ACTION-TAKEN        PIC X(50).
+           05  EXECUTION-TIME      PIC X(26).

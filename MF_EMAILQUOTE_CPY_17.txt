@@ -1,0 +1,19 @@
+       01  EMAIL-QUOTE-DATA.
+           05  EMAIL-FROM          PIC X(50).
+           05  EMAIL-SUBJECT       PIC X(100).
+           05  EMAIL-BODY          PIC X(1000).
+           05  ATTACHMENT-NAME     PIC X(50).
+           05  EXTRACTION-STATUS   PIC X(20).
+       
+       01  EXTRACTED-QUOTE-ATTRS.
+           05  EXT-QUOTE-ID        PIC X(10).
+           05  EXT-RFQ-ID          PIC X(10).
+           05  EXT-SUBMISSION-ID   PIC X(10).
+           05  EXT-CARRIER-NAME    PIC X(30).
+           05  EXT-QUOTE-AMOUNT    PIC 9(12)V99.
+           05  EXT-PREMIUM         PIC 9(10)V99.
+           05  EXT-DEDUCTIBLE      PIC 9(10)V99.
+           05  EXT-COVERAGE-LIMIT  PIC 9(15)V99.
+           05  EXT-QUOTE-DATE      PIC X(10).
+           05  EXT-VALID-UNTIL     PIC X(10).
+           05  EXT-TERMS           PIC X(200).

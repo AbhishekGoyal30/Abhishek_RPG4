@@ -1,0 +1,15 @@
+       01  RFQ-CARRIER-REQUEST.
+           05  RFQ-ID              PIC X(10).
+           05  SUBMISSION-ID       PIC X(10).
+           05  CARRIER-ID          PIC X(8).
+           05  DISTRIBUTION-METHOD PIC X(10).
+           05  RFQ-STATUS          PIC X(20).
+           05  CREATED-DATE        PIC X(10).
+       
+       01  API-CARRIER-TABLE.
+           05  API-CARRIER OCCURS 3 TIMES.
+               10  API-CARRIER-NAME    PIC X(30).
+               10  API-CARRIER-TYPE    PIC X(20).
+               10  API-CARRIER-URL     PIC X(100).
+               10  API-CARRIER-TOKEN   PIC X(50).
+               10  API-CARRIER-SEL     PIC X(1).

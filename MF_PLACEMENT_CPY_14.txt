@@ -1,0 +1,7 @@
+       01  PLACEMENT-RECORD.
+           05  PLACEMENT-ID        PIC X(10).
+           05  PLACEMENT-NAME      PIC X(30).
+           05  PLACEMENT-STATUS    PIC X(15).
+           05  PLACEMENT-PRIORITY  PIC X(10).
+           05  PLACEMENT-DUE-DATE  PIC X(10).
+           05  PLACEMENT-BROKER    PIC X(8).

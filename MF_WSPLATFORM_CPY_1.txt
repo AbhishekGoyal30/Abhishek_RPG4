@@ -1,0 +1,19 @@
+       01  WS-PLATFORM-REQUEST.
+           05  WS-SUBMISSION-ID    PIC X(10).
+           05  WS-SOURCE           PIC X(20).
+           05  WS-INSURED-NAME     PIC X(30).
+           05  WS-BROKER-EMAIL     PIC X(50).
+           05  WS-PRODUCT          PIC X(30).
+           05  WS-TRANSACTION      PIC X(15).
+           05  WS-INCEPTION-DATE   PIC X(10).
+           05  WS-EXPIRATION-DATE  PIC X(10).
+           05  WS-PROGRAM-LIMIT    PIC 9(15)V99.
+           05  WS-CARRIER-NAME     PIC X(30).
+           05  WS-PLATFORM-STATUS  PIC X(20).
+       
+       01  WS-CARRIER-TABLE.
+           05  WS-CARRIER OCCURS 3 TIMES.
+               10  WS-CARR-NAME        PIC X(30).
+               10  WS-CARR-TYPE        PIC X(20).
+               10  WS-CARR-PLATFORM    PIC X(20).
+               10  WS-CARR-SELECTED    PIC X(1).

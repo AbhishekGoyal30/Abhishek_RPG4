@@ -1,0 +1,20 @@
+       01  WORKFLOW-RECORD.
+           05  WORKFLOW-ID         PIC X(10).
+           05  WORKFLOW-NAME       PIC X(50).
+           05  CURRENT-STATE       PIC X(20).
+           05  NEXT-STATE          PIC X(20).
+           05  WORKFLOW-STATUS     PIC X(15).
+           05  ASSIGNED-USER       PIC X(30).
+           05  CREATED-DATE        PIC X(10).
+           05  DUE-DATE            PIC X(10).
+           05  PRIORITY-LEVEL      PIC X(10).
+           05  ESCALATION-FLAG     PIC X(1).
+           
+       01  WORKFLOW-STATE.
+           05  STATE-ID            PIC X(10).
+           05  STATE-NAME          PIC X(30).
+           05  STATE-TYPE          PIC X(15).
+           05  AUTO-TRANSITION     PIC X(1).
+           05  APPROVAL-REQUIRED   PIC X(1).
+           05  SLA-HOURS           PIC 9(3).
+           05  ESCALATION-HOURS    PIC 9(3).

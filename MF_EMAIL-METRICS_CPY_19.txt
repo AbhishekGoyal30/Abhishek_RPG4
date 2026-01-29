@@ -1,0 +1,19 @@
+       01  EMAIL-METRICS-RECORD.
+           05  METRIC-ID           PIC X(10).
+           05  CARRIER-NAME        PIC X(30).
+           05  EMAIL-COUNT         PIC 9(5).
+           05  RESPONSE-COUNT      PIC 9(5).
+           05  AVG-RESPONSE-TIME   PIC 9(3).
+           05  QUOTE-EXTRACTED     PIC 9(3).
+           05  PROCESSING-ERRORS   PIC 9(3).
+           05  METRIC-DATE         PIC X(10).
+           05  METRIC-STATUS       PIC X(10).
+           
+       01  EMAIL-ANALYTICS.
+           05  TOTAL-EMAILS        PIC 9(6).
+           05  PROCESSED-EMAILS    PIC 9(6).
+           05  FAILED-EMAILS       PIC 9(4).
+           05  SUCCESS-RATE        PIC 9(3)V99.
+           05  AVG-PROCESSING-TIME PIC 9(4).
+           05  PEAK-VOLUME-HOUR    PIC 9(2).
+           05  LAST-UPDATED        PIC X(26).

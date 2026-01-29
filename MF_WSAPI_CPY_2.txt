@@ -1,0 +1,18 @@
+       01  WS-API-REQUEST.
+           05  WS-SUBMISSION-ID    PIC X(10).
+           05  WS-PLACEMENT-ID     PIC X(10).
+           05  WS-PRODUCT-ID       PIC X(10).
+           05  WS-CLIENT-ID        PIC X(8).
+           05  WS-BROKER-ID        PIC X(8).
+           05  WS-CARRIER-ID       PIC X(8).
+           05  WS-BUSINESS-TYPE    PIC X(15).
+           05  WS-INCEPTION-DATE   PIC X(10).
+           05  WS-EXPIRY-DATE      PIC X(10).
+           05  WS-CURRENCY         PIC X(3).
+           05  WS-LIMIT-AMOUNT     PIC 9(15)V99.
+           05  WS-DEDUCTIBLE-AMT   PIC 9(12)V99.
+           05  WS-PREMIUM-AMT      PIC 9(12)V99.
+           05  WS-COMMISSION-PCT   PIC 9(3)V99.
+           05  WS-STATUS           PIC X(20).
+           05  WS-CREATED-DATE     PIC X(10).
+           05  WS-MODIFIED-DATE    PIC X(10).

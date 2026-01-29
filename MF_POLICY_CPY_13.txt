@@ -1,0 +1,31 @@
+       01  POLICY-RECORD.
+           05  POLICY-ID           PIC X(15).
+           05  POLICY-NUMBER       PIC X(20).
+           05  SUBMISSION-ID       PIC X(10).
+           05  QUOTE-ID            PIC X(10).
+           05  INSURED-NAME        PIC X(50).
+           05  POLICY-TYPE         PIC X(20).
+           05  INCEPTION-DATE      PIC X(10).
+           05  EXPIRY-DATE         PIC X(10).
+           05  POLICY-LIMIT        PIC 9(15)V99.
+           05  DEDUCTIBLE          PIC 9(10)V99.
+           05  TOTAL-PREMIUM       PIC 9(12)V99.
+           05  COMMISSION-RATE     PIC 9(2)V99.
+           05  COMMISSION-AMOUNT   PIC 9(10)V99.
+           05  CARRIER-NAME        PIC X(30).
+           05  BROKER-NAME         PIC X(30).
+           05  POLICY-STATUS       PIC X(15).
+           05  RENEWAL-FLAG        PIC X(1).
+           05  CREATED-DATE        PIC X(10).
+           05  LAST-MODIFIED       PIC X(26).
+           
+       01  POLICY-AMENDMENT.
+           05  AMENDMENT-ID        PIC X(15).
+           05  POLICY-ID           PIC X(15).
+           05  AMENDMENT-TYPE      PIC X(20).
+           05  AMENDMENT-DATE      PIC X(10).
+           05  EFFECTIVE-DATE      PIC X(10).
+           05  PREMIUM-CHANGE      PIC S9(10)V99.
+           05  LIMIT-CHANGE        PIC S9(12)V99.
+           05  AMENDMENT-REASON    PIC X(100).
+           05  AMENDMENT-STATUS    PIC X(15).

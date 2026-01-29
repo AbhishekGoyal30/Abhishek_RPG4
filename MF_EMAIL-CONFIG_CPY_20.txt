@@ -1,0 +1,22 @@
+       01  EMAIL-CONFIG-RECORD.
+           05  CONFIG-ID           PIC X(10).
+           05  EMAIL-SERVER        PIC X(50).
+           05  SERVER-PORT         PIC 9(5).
+           05  SERVER-TYPE         PIC X(10).
+           05  USERNAME            PIC X(50).
+           05  PASSWORD            PIC X(50).
+           05  SSL-FLAG            PIC X(1).
+           05  TIMEOUT-SECONDS     PIC 9(3).
+           05  MAX-CONNECTIONS     PIC 9(2).
+           05  CONFIG-STATUS       PIC X(10).
+           
+       01  EMAIL-PROCESSING.
+           05  EMAIL-ID            PIC X(15).
+           05  FROM-ADDRESS        PIC X(100).
+           05  TO-ADDRESS          PIC X(100).
+           05  EMAIL-SUBJECT       PIC X(200).
+           05  EMAIL-DATE          PIC X(10).
+           05  EMAIL-TIME          PIC X(8).
+           05  ATTACHMENT-COUNT    PIC 9(2).
+           05  PROCESSING-STATUS   PIC X(15).
+           05  EXTRACTED-DATA      PIC X(500).

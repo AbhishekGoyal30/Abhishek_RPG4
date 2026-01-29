@@ -1,0 +1,10 @@
+       01  REFERENCE-DATA-RECORD.
+           05  REF-TYPE            PIC X(20).
+           05  REF-CODE            PIC X(10).
+           05  REF-VALUE           PIC X(50).
+           05  REF-DESCRIPTION     PIC X(100).
+           05  PARENT-CODE         PIC X(10).
+           05  SORT-ORDER          PIC 9(3).
+           05  EFFECTIVE-DATE      PIC X(10).
+           05  EXPIRY-DATE         PIC X(10).
+           05  REF-STATUS          PIC X(10).

@@ -1,0 +1,11 @@
+       01  PERFORMANCE-METRICS.
+           05  METRIC-ID           PIC X(10).
+           05  PROGRAM-NAME        PIC X(8).
+           05  TRANSACTION-COUNT   PIC 9(8).
+           05  AVG-RESPONSE-TIME   PIC 9(5).
+           05  MAX-RESPONSE-TIME   PIC 9(5).
+           05  MIN-RESPONSE-TIME   PIC 9(5).
+           05  ERROR-COUNT         PIC 9(5).
+           05  SUCCESS-RATE        PIC 9(3)V99.
+           05  METRIC-DATE         PIC X(10).
+           05  METRIC-TIME         PIC X(8).
